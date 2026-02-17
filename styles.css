@@ -1,0 +1,21 @@
+/* Estilos iniciales (como tu primera imagen) */
+        body {
+            background-color: white; /* Fondo blanco */
+            font-family: sans-serif; /* Fuente simple */
+            padding: 20px;
+            transition: background-color 0.5s ease; /* Efecto suave al cambiar color */
+        }
+
+        /* Estilo del botón */
+        button {
+            padding: 5px 10px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        /* El mensaje empieza oculto */
+        #mensaje {
+            display: none;
+            font-size: 20px;
+            font-weight: bold;
+        }
